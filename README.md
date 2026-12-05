@@ -61,6 +61,7 @@ The plugin list is generated automatically from [this file](https://github.com/s
 - [Desk Pet](https://github.com/super-productivity/ridonculous/tree/main/plugins/desk-pet) - Experimental: Mochi, a rice cake on every page, fed by finished tasks and grumpy about overdue ones. Uses an unofficial hack that a future app update could break; requires Super Productivity 20.0.0.
 - [Deadlines](https://github.com/Jontata/deadlines-plugin) - List, Calendar, and Timeline views for deadlines and fixed dates in Super Productivity.
 - [Gamify](https://github.com/ptrckmgl/sp-gamify) - Earn XP and levels for tasks and habits, keep daily-goal and habit streaks, and lose XP for overdue tasks and missed habits.
+- [Liquid Glass UI](https://github.com/nkte-X/sp-liquid-glass-ui) - Liquid Glass look in light and dark mode for Mac, iPhone and more: bundled theme, wallpapers, accent colour, floating tab bar and scroll edge effect. Requires Super Productivity 20.0.0.
 
 
 ## Articles & Reviews
